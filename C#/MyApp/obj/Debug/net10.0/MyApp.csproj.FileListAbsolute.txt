@@ -1,0 +1,11 @@
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\bin\Debug\net10.0\MyApp.deps.json
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\bin\Debug\net10.0\MyApp.dll
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\bin\Debug\net10.0\MyApp.pdb
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\obj\Debug\net10.0\MyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\obj\Debug\net10.0\MyApp.AssemblyInfoInputs.cache
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\obj\Debug\net10.0\MyApp.AssemblyInfo.cs
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\obj\Debug\net10.0\MyApp.csproj.CoreCompileInputs.cache
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\obj\Debug\net10.0\MyApp.dll
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\obj\Debug\net10.0\refint\MyApp.dll
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\obj\Debug\net10.0\MyApp.pdb
+C:\Users\Master\Downloads\Testing Units\C#\MyApp\obj\Debug\net10.0\ref\MyApp.dll

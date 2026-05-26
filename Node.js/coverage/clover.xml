@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1779713989750" clover="3.2.0">
+  <project timestamp="1779713989750" name="All files">
+    <metrics statements="53" coveredstatements="50" conditionals="23" coveredconditionals="23" methods="24" coveredmethods="21" elements="100" coveredelements="94" complexity="0" loc="53" ncloc="53" packages="1" files="6" classes="6"/>
+    <file name="MathHelper.js" path="C:\Users\Master\Downloads\Testing Units\Node.js\src\MathHelper.js">
+      <metrics statements="4" coveredstatements="4" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
+      <line num="2" count="2" type="stmt"/>
+      <line num="6" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="7" count="1" type="stmt"/>
+      <line num="10" count="1" type="stmt"/>
+    </file>
+    <file name="Orderservice.js" path="C:\Users\Master\Downloads\Testing Units\Node.js\src\Orderservice.js">
+      <metrics statements="18" coveredstatements="15" conditionals="4" coveredconditionals="4" methods="6" coveredmethods="3"/>
+      <line num="5" count="1" type="stmt"/>
+      <line num="9" count="1" type="stmt"/>
+      <line num="17" count="0" type="stmt"/>
+      <line num="18" count="0" type="stmt"/>
+      <line num="22" count="0" type="stmt"/>
+      <line num="33" count="5" type="stmt"/>
+      <line num="34" count="5" type="stmt"/>
+      <line num="35" count="5" type="stmt"/>
+      <line num="46" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="47" count="2" type="stmt"/>
+      <line num="50" count="5" type="stmt"/>
+      <line num="52" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="53" count="1" type="stmt"/>
+      <line num="56" count="4" type="stmt"/>
+      <line num="58" count="4" type="stmt"/>
+      <line num="59" count="4" type="stmt"/>
+      <line num="61" count="4" type="stmt"/>
+      <line num="65" count="1" type="stmt"/>
+    </file>
+    <file name="ShoppingCart.js" path="C:\Users\Master\Downloads\Testing Units\Node.js\src\ShoppingCart.js">
+      <metrics statements="9" coveredstatements="9" conditionals="2" coveredconditionals="2" methods="8" coveredmethods="8"/>
+      <line num="3" count="5" type="stmt"/>
+      <line num="7" count="7" type="stmt"/>
+      <line num="8" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="1" type="stmt"/>
+      <line num="11" count="6" type="stmt"/>
+      <line num="16" count="2" type="stmt"/>
+      <line num="20" count="2" type="stmt"/>
+      <line num="24" count="1" type="stmt"/>
+      <line num="28" count="1" type="stmt"/>
+    </file>
+    <file name="Stringhelper.js" path="C:\Users\Master\Downloads\Testing Units\Node.js\src\Stringhelper.js">
+      <metrics statements="9" coveredstatements="9" conditionals="9" coveredconditionals="9" methods="3" coveredmethods="3"/>
+      <line num="4" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="5" count="2" type="stmt"/>
+      <line num="7" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="8" count="2" type="stmt"/>
+      <line num="10" count="2" type="stmt"/>
+      <line num="14" count="5" type="stmt"/>
+      <line num="23" count="6" type="cond" truecount="4" falsecount="0"/>
+      <line num="24" count="3" type="stmt"/>
+      <line num="28" count="1" type="stmt"/>
+    </file>
+    <file name="userService.js" path="C:\Users\Master\Downloads\Testing Units\Node.js\src\userService.js">
+      <metrics statements="9" coveredstatements="9" conditionals="6" coveredconditionals="6" methods="4" coveredmethods="4"/>
+      <line num="3" count="4" type="stmt"/>
+      <line num="7" count="3" type="cond" truecount="4" falsecount="0"/>
+      <line num="8" count="1" type="stmt"/>
+      <line num="10" count="2" type="stmt"/>
+      <line num="11" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="12" count="1" type="stmt"/>
+      <line num="16" count="1" type="stmt"/>
+      <line num="17" count="3" type="stmt"/>
+      <line num="21" count="1" type="stmt"/>
+    </file>
+    <file name="weatherService.js" path="C:\Users\Master\Downloads\Testing Units\Node.js\src\weatherService.js">
+      <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <line num="1" count="1" type="stmt"/>
+      <line num="4" count="2" type="stmt"/>
+      <line num="7" count="1" type="stmt"/>
+      <line num="10" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
